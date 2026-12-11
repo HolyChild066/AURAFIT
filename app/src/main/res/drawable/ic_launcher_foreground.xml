@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized AuraFit 'A' + barbell bar in neon lime #A4E66D -->
+    <path
+        android:fillColor="#A4E66D"
+        android:pathData="M54,26 L75,78 L65,78 L60.5,66 L47.5,66 L43,78 L33,78 Z M54,41 L49.8,56 L58.2,56 Z" />
+    <path
+        android:fillColor="#67D391"
+        android:pathData="M24,57 L34,57 L34,63 L24,63 Z M74,57 L84,57 L84,63 L74,63 Z M20,54 L24,54 L24,66 L20,66 Z M84,54 L88,54 L88,66 L84,66 Z" />
+</vector>

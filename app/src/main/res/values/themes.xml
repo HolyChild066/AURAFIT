@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.AuraFit" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#111411</item>
+        <item name="android:navigationBarColor">#111411</item>
+        <item name="android:windowBackground">#111411</item>
+    </style>
+
+    <style name="Theme.AuraFit.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#111411</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground_img</item>
+        <item name="postSplashScreenTheme">@style/Theme.AuraFit</item>
+    </style>
+</resources>

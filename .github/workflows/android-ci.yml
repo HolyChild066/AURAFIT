@@ -1,0 +1,26 @@
+name: AuraFit Android CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Run Unit Tests
+        run: ./gradlew testDebugUnitTest --no-daemon
+      - name: Run Android Lint
+        run: ./gradlew lintDebug --no-daemon
+      - name: Build Debug APK
+        run: ./gradlew assembleDebug --no-daemon
+      - name: Build Minified Release APK & Play Store AAB
+        run: ./gradlew assembleRelease bundleRelease --no-daemon
